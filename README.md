@@ -2,8 +2,8 @@
 
 This is a full-stack web application built for the Workik AI internship assignment. It integrates with the GitHub API and uses Google's Gemini AI to automatically generate test case summaries, code, and pull requests for any public repository.
 
-![App Screenshot](./demo-screenshot.png)
-*(**Note:** To add your own screenshot, take a picture of your running application, name it `demo-screenshot.png`, and place it in the root of your project folder.)*
+App Screenshot<img width="1892" height="1010" alt="demo-screenshot png" src="https://github.com/user-attachments/assets/9078c7b5-587c-470c-906d-8f43762e0457" />
+
 
 ---
 
